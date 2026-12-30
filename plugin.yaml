@@ -1,0 +1,7 @@
+id: desk
+name: 书桌
+version: 0.1.0
+description: 本地知识库：给 TXT/Markdown/DOCX/EPUB/简单 PDF 做全文索引，检索结果带文件与段落/页码引用，默认本地处理，不做 OCR。
+apiVersion: "1.0.0"
+depends: [tools, web]
+repository: https://github.com/gfdcgjiy/whalelife-plugin-desk
